@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Nguyen Thai Thinh | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"/>
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="#" class="logo">Thinh Nguyen</a>
+      <div class="nav-links" id="nav-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <button class="menu-toggle" id="menu-toggle">
+        <i class="fas fa-bars"></i>
+      </button>
+    </div>
+  </nav>
+
+<!-- Home Section -->
+<section id="home" class="home">
+    <div class="hero-content">
+      <img src="photo.jpg" alt="Nguyen Thai Thinh" class="profile-photo">
+      <h1>Hi, I'm <span class="highlight">Nguyen Thai Thinh</span></h1>
+      <p class="subtitle">Software Engineering Student • Aspiring Intern Developer</p>
+      <p class="description">
+        FPT University student with 70% scholarship. Passionate about C#, .NET, Java and building practical applications.
+      </p>
+      <div class="cta-buttons">
+        <a href="#projects" class="btn primary">Explore My Projects</a>
+        <a href="#contact" class="btn secondary">Let's Connect</a>
+      </div>
+  
+      <!-- Social Links -->
+      <div class="social-links">
+        <a href="https://www.facebook.com/nguyen.thinh.257990" target="_blank" class="social-icon">
+          <i class="fab fa-facebook"></i>
+        </a>
+        <a href="tel:0867147897" class="social-icon">
+          <i class="fas fa-phone"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="section">
+    <div class="section-title"><h2>About Me</h2></div>
+    <div class="about-content">
+      <p>
+        I am a Software Engineering student at FPT University with a strong foundation in programming and web development. 
+        I am seeking an internship opportunity to apply my knowledge and grow as a professional developer.
+      </p>
+      <p>
+        Currently holding a 70% scholarship and IELTS 6.0. I am eager to contribute to real-world projects and learn from experienced teams.
+      </p>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="section bg-dark">
+    <div class="section-title"><h2>Skills</h2></div>
+    <div class="skills-grid" id="skills-grid"></div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="section">
+    <div class="section-title"><h2>Featured Projects</h2></div>
+    <div class="projects-grid" id="projects-grid"></div>
+  </section>
+
+ <!-- Contact Section -->
+<section id="contact" class="section bg-dark">
+    <div class="section-title"><h2>Contact Me</h2></div>
+    <div class="contact-info">
+      <p><strong>Phone:</strong> <a href="tel:0867147897">0867 147 897</a></p>
+      <p><strong>Email:</strong> untitled061205@gmail.com</p>
+    </div>
+    <div class="contact-form-container">
+      <form id="contact-form" class="contact-form">
+        <input type="text" id="name" placeholder="Your Name" required />
+        <input type="email" id="email" placeholder="Your Email" required />
+        <textarea id="message" rows="6" placeholder="Your Message" required></textarea>
+        <button type="submit" class="btn primary">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 Nguyen Thai Thinh. All Rights Reserved.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
